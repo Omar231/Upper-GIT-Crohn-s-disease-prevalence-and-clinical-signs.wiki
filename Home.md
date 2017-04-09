@@ -1,0 +1,1 @@
+![This is the research proposal Flowchart. It may be useful as a guide.](http://irclmc.edu.np/wp-content/uploads/2016/05/Research-proposal-flow-chart.jpg)Welcome to the Upper-GIT-Crohn-s-disease-prevalence-and-clinical-signs wiki!
